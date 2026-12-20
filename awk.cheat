@@ -1,6 +1,7 @@
 % awk
 ; https://gist.github.com/Rafe/3102414
 
+; ## Useful command lines
 # Count lines (emulates "wc -l")
 awk 'END{print NR}' <file>
 

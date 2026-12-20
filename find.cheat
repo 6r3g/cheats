@@ -1,5 +1,6 @@
 % find
 
+; ## Useful command lines
 # Lists files with a specific extension that are older than x days
 find /<path> -name "*.<ext>" -type f -mtime +<days>
 

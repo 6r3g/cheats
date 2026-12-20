@@ -1,5 +1,6 @@
 % curl, http
 
+; ## Useful command lines
 # send a get http request
 curl <url>
 

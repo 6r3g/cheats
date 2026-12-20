@@ -1,5 +1,6 @@
 % powershell
 
+; ## Useful command lines
 # Download a file
 powershell.exe -ExecutionPolicy Bypass -NoLogo -NonInteractive -NoProfile "(New-Object System.Net.WebClient).DownloadFile('http://<server>/<source_file>','<dest_file>')"
 

@@ -1,5 +1,6 @@
 % nsenter
 
+; ## Useful command lines
 # Run a specific command using the same namespaces as an existing process (most concise)
 sudo nsenter --target <container_pid> --all <command>
 

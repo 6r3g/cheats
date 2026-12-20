@@ -1,5 +1,6 @@
 % systemctl, service
 
+; ## Useful command lines
 # Start service
 systemctl start <service_inactive>
 

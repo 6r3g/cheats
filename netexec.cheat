@@ -1,5 +1,6 @@
 % netexec, nxc 
 
+; ## Useful command lines
 # Enumerate hosts, network
 nxc smb <ip>
 

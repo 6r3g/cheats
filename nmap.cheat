@@ -1,5 +1,6 @@
 % nmap
 
+; ## Useful command lines
 # Which hosts are alive
 nmap -sn <ip_range>
 

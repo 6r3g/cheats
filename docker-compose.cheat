@@ -1,5 +1,6 @@
 % docker compose
 
+; ## Useful command lines
 # Builds, (re)creates, starts, and attaches to containers for all services
 docker compose up
 

@@ -2,6 +2,7 @@
 ; https://github.com/SinTan1729/chhoto-url-cli
 ; Assume => alias chhoto='chhoto --api-key $CHHOTO_API_KEY --url $CHHOTO_URL'
 
+; ## Useful command lines
 # Create new short link without expiry
 chhoto new <long_url> <short_code>
 

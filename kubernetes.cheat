@@ -1,5 +1,6 @@
 % kubernetes, k8s
 
+; ## Useful command lines
 # Print all contexts
 kubectl config get-contexts
 

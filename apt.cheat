@@ -1,5 +1,6 @@
 % apt
 
+; ## Useful command lines
 # Update content listings from package repositories
 apt update
 

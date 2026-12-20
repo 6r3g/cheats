@@ -1,5 +1,6 @@
 % gpg
 
+; ## Useful command lines
 # gpg version
 gpg --version
 

@@ -1,5 +1,6 @@
 % docker
 
+; ## Useful command lines
 # Remove an image
 docker image rm <image_id>
 

@@ -1,5 +1,6 @@
 % certutil
 
+; ## Useful command lines
 # Generate and display a cryptographic hash over a file
 certutil.exe -hashfile <file> {{md2|md4|md5|sha1|sha256|sha384|sha512}}
 

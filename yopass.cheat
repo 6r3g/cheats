@@ -4,6 +4,7 @@
 ; If private instance, assume 'alias yopass=yopass --api $MY_YOPASS_API --url $MY_YOPASS_URL'
 ; or env like YOPASS_API=<url> and YOPASS_URL=<url>
 
+; ## Useful command lines
 # Encrypt and share secret from stdin for 1h with "burn after reading"
 printf '<secret>' | yopass
 

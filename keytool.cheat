@@ -1,6 +1,6 @@
 % java keytool, certificate, encryption
 
-## Creating
+; ## Creating
 # Generate a Java keystore and key pair
 keytool -genkey -alias <ALIAS> -keyalg RSA -keystore <OUTPUT_JKS> -keysize <RSA_LENGTH>
 
@@ -18,7 +18,7 @@ keytool -genkey -keyalg RSA -alias <ALIAS> -keystore <OUTPUT_JKS> -storepass <PA
 
 
 
-## Verifying
+; ## Verifying
 # Check a stand-alone certificate
 keytool -printcert -v -file <INPUT_CRT>
 
@@ -30,7 +30,7 @@ keytool -list -v -keystore <INPUT_JKS> -alias <ALIAS>
 
 
 
-## Other
+; ## Other
 # Remove a certificate from a keystore
 keytool -delete -alias <ALIAS> -keystore <INPUT_JKS>
 

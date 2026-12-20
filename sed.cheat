@@ -2,6 +2,7 @@
 ; https://karandeepsingh.ca/posts/sed-command-cheat-sheet-30-essential-one-liners/
 ; https://gist.github.com/ssstonebraker/6140154
 
+; ## Useful command lines
 # Add line numbers
 sed = <file> | sed 'N;s/\n/\t/'
 

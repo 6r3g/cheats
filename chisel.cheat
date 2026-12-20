@@ -1,7 +1,7 @@
 % chisel
-
 ; https://github.com/jpillora/chisel
 
+; ## Useful command lines
 # Launch chisel server on 8000
 chisel server -p 8000 --reverse &
 
