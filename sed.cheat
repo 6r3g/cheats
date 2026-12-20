@@ -1,6 +1,5 @@
 % sed
-; https://karandeepsingh.ca/posts/sed-command-cheat-sheet-30-essential-one-liners/
-; https://gist.github.com/ssstonebraker/6140154
+; rfcish-tags: shell
 
 ; ## Useful command lines
 # Add line numbers
@@ -77,3 +76,7 @@ sed 's/\(word1\) \(word2\)/\2 \1/g' <file>
 
 # If a line ends with a backslash, append the next line to it
 sed -e :a -e '/\\$/N; s/\\\n//; ta' <file>
+
+; ## Sources
+; https://karandeepsingh.ca/posts/sed-command-cheat-sheet-30-essential-one-liners/
+; https://gist.github.com/ssstonebraker/6140154

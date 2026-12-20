@@ -1,5 +1,4 @@
 % awk
-; https://gist.github.com/Rafe/3102414
 
 ; ## Useful command lines
 # Count lines (emulates "wc -l")
@@ -64,3 +63,6 @@ awk '!a[$0]++' <file>
 
 # Remove duplicate, nonconsecutive lines (most efficient)
 awk '!($0 in a){a[$0];print}' <file>
+
+; ## Sources
+; https://gist.github.com/Rafe/3102414
